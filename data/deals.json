@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-14T00:57:26.661Z",
-    "lastAttemptAt": "2026-12-14T00:57:26.661Z",
+    "generatedAt": "2026-12-15T06:41:46.029Z",
+    "lastAttemptAt": "2026-12-15T06:41:46.029Z",
     "origin": "POA",
     "currency": "BRL",
     "source": "Travelpayouts / Aviasales Data API",
@@ -33,7 +33,7 @@
       "firstMonth": "2026-12",
       "lastMonth": "2028-05"
     },
-    "freshDealCount": 396,
+    "freshDealCount": 384,
     "carriedForwardCount": 0
   },
   "deals": [
@@ -446,30 +446,6 @@
       }
     },
     {
-      "id": "9e75ec7534fb1bf142ac",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-03-23T05:05:00-03:00",
-      "returnAt": "2027-03-30T18:45:00-03:00",
-      "price": 288,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1080,
-      "actual": true,
-      "link": "/search/POA2303SAO30031?t=G318057783001805825100000780POAGIGVCP18064323001806450300000300VCPGIGPOA_7b2817c8158e3ee8d32db292f9981244_4139&search_date=11122026&expected_price_uuid=01a2660b-023a-8040-2511-c000eec35c36&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VZ76cUh5p1qzYt8d79LAdA&expected_price_source=share&expected_price_currency=brl&expected_price=288",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2093",
-        "requestedMonth": "2027-03"
-      }
-    },
-    {
       "id": "abbff7efa331808bdbd3",
       "origin": "POA",
       "destination": "SAO",
@@ -515,102 +491,6 @@
         "destinationAirport": "VCP",
         "flightNumber": "2093",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "75de892a58682ecf629a",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-03-30T10:05:00-03:00",
-      "returnAt": "2027-04-06T09:25:00-03:00",
-      "price": 288,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 730,
-      "actual": true,
-      "link": "/search/POA3003SAO06041?t=G318064011001806429900000480POAGIGVCP18070035001807018500000250VCPGIGPOA_f7093e174549c63b62f85b8834f68d32_4139&search_date=11122026&expected_price_uuid=01a2660a-0fcd-8040-2219-cb6500dcac25&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YcSUHrMt9cp4sdEdnLMfng&expected_price_source=share&expected_price_currency=brl&expected_price=288",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "1825",
-        "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "a514f1106b8eed68714f",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-06T04:20:00-03:00",
-      "returnAt": "2027-04-13T09:25:00-03:00",
-      "price": 288,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 515,
-      "actual": true,
-      "link": "/search/POA0604SAO13041?t=G318069852001807001100000265POAGIGVCP18076083001807623300000250VCPGIGPOA_aa0aebcda6cd44c3c57c0269375b70ad_4110&search_date=10122026&expected_price_uuid=01a25ea4-e60a-8030-e358-139c741f7660&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sFpk4-mYxqfQtvb_lfpQ0Q&expected_price_source=share&expected_price_currency=brl&expected_price=288",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2093",
-        "requestedMonth": "2027-04"
-      }
-    },
-    {
-      "id": "f786f6d67a4b8042e4a0",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-07T04:20:00-03:00",
-      "returnAt": "2027-04-14T09:25:00-03:00",
-      "price": 288,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 515,
-      "actual": true,
-      "link": "/search/POA0704SAO14041?t=G318070716001807087500000265POAGIGVCP18076947001807709700000250VCPGIGPOA_184e40ae2ac045ca780d734a868ec845_4124&search_date=10122026&expected_price_uuid=01a26161-0b01-8030-2264-02fc85a68c3a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sFpk4-mYxqfQtvb_lfpQ0Q&expected_price_source=share&expected_price_currency=brl&expected_price=288",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2093",
-        "requestedMonth": "2027-04"
-      }
-    },
-    {
-      "id": "80e9713f225ed7964f45",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-10T04:20:00-03:00",
-      "returnAt": "2027-04-17T18:50:00-03:00",
-      "price": 288,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1120,
-      "actual": true,
-      "link": "/search/POA1004SAO17041?t=G318073308001807380300000825POAGIGVCP18079878001808005500000295VCPGIGPOA_648c61e6f78a17942c73ef28c488bfd3_4124&search_date=10122026&expected_price_uuid=01a2615d-b587-8031-27cd-745230093218&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lopPv7Q6Ma4HRW6RSexO_w&expected_price_source=share&expected_price_currency=brl&expected_price=288",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2093",
-        "requestedMonth": "2027-04"
       }
     },
     {
@@ -734,12 +614,12 @@
       }
     },
     {
-      "id": "3da7f6f0f5da48f94f45",
+      "id": "2735c5c7cbfb9e4a2c5e",
       "origin": "POA",
       "destination": "SAO",
       "departureAt": "2027-03-18T09:05:00-03:00",
       "returnAt": "2027-03-22T17:15:00-03:00",
-      "price": 317,
+      "price": 306,
       "currency": "BRL",
       "airline": "AD",
       "transfers": 0,
@@ -747,7 +627,7 @@
       "foundAt": null,
       "duration": 200,
       "actual": true,
-      "link": "/search/POA1803SAO22031?t=AD18053607001805366700000100POAVCP18057357001805741700000100VCPPOA_4b718af055d7a73026806f07acaf319a_4537&search_date=10122026&expected_price_uuid=01a26167-5720-8030-61d9-0bf9e898ffce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtjTPT3SOZD1ro7hAiDvng&expected_price_source=share&expected_price_currency=brl&expected_price=317",
+      "link": "/search/POA1803SAO22031?t=AD18053607001805366700000100POAVCP18057357001805741700000100VCPPOA_4b718af055d7a73026806f07acaf319a_4413&search_date=14122026&expected_price_uuid=01a275fe-1722-8040-2abd-4c5b0282d2f5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KtjTPT3SOZD1ro7hAiDvng&expected_price_source=share&expected_price_currency=brl&expected_price=306",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
@@ -755,6 +635,198 @@
         "destinationAirport": "VCP",
         "flightNumber": "2687",
         "requestedMonth": "2027-03"
+      }
+    },
+    {
+      "id": "49547e07913619b4c18e",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-03-23T09:05:00-03:00",
+      "returnAt": "2027-03-30T17:15:00-03:00",
+      "price": 306,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 200,
+      "actual": true,
+      "link": "/search/POA2303SAO30031?t=AD18057927001805798700000100POAVCP18064269001806432900000100VCPPOA_4f6f946b6128319ebf8dc8a41eeb5757_4413&search_date=14122026&expected_price_uuid=01a275fc-e004-8040-2147-cd2cd97e39a9&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PrfphUas4u_mROL75RPEPQ&expected_price_source=share&expected_price_currency=brl&expected_price=306",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2687",
+        "requestedMonth": "2027-03"
+      }
+    },
+    {
+      "id": "9f7b5cfa49b8a741b47c",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-03-30T13:50:00-03:00",
+      "returnAt": "2027-04-06T17:15:00-03:00",
+      "price": 306,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 200,
+      "actual": true,
+      "link": "/search/POA3003SAO06041?t=AD18064146001806420600000100POAVCP18070317001807037700000100VCPPOA_bc71518292b0d5aaea3ec2b5f9d7fc02_4413&search_date=14122026&expected_price_uuid=01a275fd-7913-8040-a828-f2999be17be8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RLH90ayQZ8pBqTZYImpDrw&expected_price_source=share&expected_price_currency=brl&expected_price=306",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2718",
+        "requestedMonth": "2027-03"
+      }
+    },
+    {
+      "id": "3413c65b91bf94f59c94",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-06T09:05:00-03:00",
+      "returnAt": "2027-04-20T17:15:00-03:00",
+      "price": 306,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 200,
+      "actual": true,
+      "link": "/search/POA0604SAO20041?t=AD18070023001807008300000100POAVCP18082413001808247300000100VCPPOA_b770fe44ef053ca96b7ea3796912b413_4413&search_date=14122026&expected_price_uuid=01a27600-5eef-8040-23e9-028cd6ee117c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7zmrW3AEaayES3pZ0Q5X1w&expected_price_source=share&expected_price_currency=brl&expected_price=306",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2687",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
+      "id": "503e08e72e751e7270f6",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-06T09:05:00-03:00",
+      "returnAt": "2027-04-27T17:15:00-03:00",
+      "price": 306,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 200,
+      "actual": true,
+      "link": "/search/POA0604SAO27041?t=AD18070023001807008300000100POAVCP18088461001808852100000100VCPPOA_0df4d5385463f3210541cf04202d973e_4413&search_date=14122026&expected_price_uuid=01a27602-8aa8-8040-6f71-8568d82afec3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=idxlwlUGVum3NCgBI_evOA&expected_price_source=share&expected_price_currency=brl&expected_price=306",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2687",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
+      "id": "af7efaef25279c9729e2",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-14T09:05:00-03:00",
+      "returnAt": "2027-04-21T17:15:00-03:00",
+      "price": 306,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 200,
+      "actual": true,
+      "link": "/search/POA1404SAO21041?t=AD18076935001807699500000100POAVCP18083277001808333700000100VCPPOA_06a4a2fcf0a421e6ad003b057151ea61_4413&search_date=14122026&expected_price_uuid=01a275ff-5df1-8040-2858-e571277f3d8f&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PrfphUas4u_mROL75RPEPQ&expected_price_source=share&expected_price_currency=brl&expected_price=306",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2687",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
+      "id": "8194ce326c873ff9760a",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-06T04:20:00-03:00",
+      "returnAt": "2027-04-13T09:25:00-03:00",
+      "price": 312,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 515,
+      "actual": true,
+      "link": "/search/POA0604SAO13041?t=G318069852001807001100000265POAGIGVCP18076083001807623300000250VCPGIGPOA_aa0aebcda6cd44c3c57c0269375b70ad_4496&search_date=14122026&expected_price_uuid=01a275fb-f35b-8040-a07d-b1905e891558&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sFpk4-mYxqfQtvb_lfpQ0Q&expected_price_source=share&expected_price_currency=brl&expected_price=312",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2093",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
+      "id": "bc7e8ffd0c32646a2915",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-07T10:05:00-03:00",
+      "returnAt": "2027-04-14T09:25:00-03:00",
+      "price": 312,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 730,
+      "actual": true,
+      "link": "/search/POA0704SAO14041?t=G318070923001807121100000480POAGIGVCP18076947001807709700000250VCPGIGPOA_04158198dddbd6575e4ef6a1603e07b0_4496&search_date=14122026&expected_price_uuid=01a275fb-0445-8040-a57b-62e027f308fa&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YcSUHrMt9cp4sdEdnLMfng&expected_price_source=share&expected_price_currency=brl&expected_price=312",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "1825",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
+      "id": "6e57d157349ccebb9812",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-04-10T04:20:00-03:00",
+      "returnAt": "2027-04-17T18:50:00-03:00",
+      "price": 312,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 1120,
+      "actual": true,
+      "link": "/search/POA1004SAO17041?t=G318073308001807380300000825POAGIGVCP18079878001808005500000295VCPGIGPOA_648c61e6f78a17942c73ef28c488bfd3_4496&search_date=14122026&expected_price_uuid=01a275fb-8bdb-8040-6781-c1e0dff795de&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lopPv7Q6Ma4HRW6RSexO_w&expected_price_source=share&expected_price_currency=brl&expected_price=312",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2093",
+        "requestedMonth": "2027-04"
       }
     },
     {
@@ -779,30 +851,6 @@
         "destinationAirport": "VCP",
         "flightNumber": "2687",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "c9b21236095de7fa55d0",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-14T09:05:00-03:00",
-      "returnAt": "2027-04-21T17:15:00-03:00",
-      "price": 317,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 200,
-      "actual": true,
-      "link": "/search/POA1404SAO21041?t=AD18076935001807699500000100POAVCP18083277001808333700000100VCPPOA_06a4a2fcf0a421e6ad003b057151ea61_4537&search_date=10122026&expected_price_uuid=01a26161-5aae-8030-e2c0-e7e2a365ad58&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PrfphUas4u_mROL75RPEPQ&expected_price_source=share&expected_price_currency=brl&expected_price=317",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2687",
-        "requestedMonth": "2027-04"
       }
     },
     {
@@ -1478,30 +1526,6 @@
       }
     },
     {
-      "id": "8405d8493c33be62a05b",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-10T09:05:00-03:00",
-      "returnAt": "2027-04-18T22:35:00-03:00",
-      "price": 338,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 200,
-      "actual": true,
-      "link": "/search/POA1004SAO18041?t=AD18073479001807353900000100POAVCP18080877001808093700000100VCPPOA_237cf0d72960cd61b29ee79cf25657c5_4914&search_date=08122026&expected_price_uuid=01a252f9-bd5e-8030-a46d-85ee98126b7b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=97uFQIbVo4yIJVAEGqgyGA&expected_price_source=share&expected_price_currency=brl&expected_price=338",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2687",
-        "requestedMonth": "2027-04"
-      }
-    },
-    {
       "id": "9fe22610e337288e4885",
       "origin": "POA",
       "destination": "SAO",
@@ -1694,30 +1718,6 @@
       }
     },
     {
-      "id": "2d4751fa935a7b3364fe",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-03-10T15:20:00-03:00",
-      "returnAt": "2027-03-13T22:35:00-03:00",
-      "price": 345,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 200,
-      "actual": true,
-      "link": "/search/POA1003SAO13031?t=AD18046920001804698000000100POAVCP18049773001804983300000100VCPPOA_12b1716fccaeaa54a3e0de650897d6c6_5035&search_date=07122026&expected_price_uuid=01a25055-0ad6-8030-aade-1310eb3c390e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6cGy9l5HUHO6FB7cr_3TBg&expected_price_source=share&expected_price_currency=brl&expected_price=345",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2727",
-        "requestedMonth": "2027-03"
-      }
-    },
-    {
       "id": "c030eb6a34c854c9480c",
       "origin": "POA",
       "destination": "SAO",
@@ -1739,30 +1739,6 @@
         "destinationAirport": "VCP",
         "flightNumber": "2687",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "9a1d05d1b44f681cd111",
-      "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-02-24T19:35:00-03:00",
-      "returnAt": "2027-03-03T05:40:00-03:00",
-      "price": 347,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 125,
-      "actual": true,
-      "link": "/search/POA2402FLN03031?t=G318034977001803501300000060POAFLN18040524001804056300000065FLNPOA_35eefac213700b3b29c9a5905340d381_5007&search_date=09122026&expected_price_uuid=01a25c3b-17c1-8040-2757-c63ea95450fb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q1zqiD5YpXaB2_r1f3_I9w&expected_price_source=share&expected_price_currency=brl&expected_price=347",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1959",
-        "requestedMonth": "2027-02"
       }
     },
     {
@@ -2966,30 +2942,6 @@
       }
     },
     {
-      "id": "1f43ef7cd5ed0c171f70",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-10T10:25:00-03:00",
-      "returnAt": "2027-04-16T21:00:00-03:00",
-      "price": 383,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 210,
-      "actual": true,
-      "link": "/search/POA1004SAO16041?t=LA18073527001807358700000100POAVCP18079092001807915800000110VCPPOA_b753626648bb403ec89aa0fb9d3368ab_5557&search_date=08122026&expected_price_uuid=01a252f9-bbdc-8030-642d-808c66cc99b0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JMkk2AH1r7ODa10u0Ab0mw&expected_price_source=share&expected_price_currency=brl&expected_price=383",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2688",
-        "requestedMonth": "2027-04"
-      }
-    },
-    {
       "id": "ecdc072bf2fa9904ad50",
       "origin": "POA",
       "destination": "SAO",
@@ -3059,30 +3011,6 @@
         "destinationAirport": "FLN",
         "flightNumber": "1959",
         "requestedMonth": "2027-02"
-      }
-    },
-    {
-      "id": "63cb67dc3c43c606f10d",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-04-11T06:30:00-03:00",
-      "returnAt": "2027-04-14T17:15:00-03:00",
-      "price": 385,
-      "currency": "BRL",
-      "airline": "LA",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 210,
-      "actual": true,
-      "link": "/search/POA1104SAO14041?t=LA18074250001807431600000110POAVCP18077229001807728900000100VCPPOA_05ba3c88c2a0a7acca512647e365315e_5586&search_date=08122026&expected_price_uuid=01a252fa-4100-8031-27fa-559039aef8c0&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aYGkasOPwRV3hT6PjN1UOQ&expected_price_source=share&expected_price_currency=brl&expected_price=385",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "4680",
-        "requestedMonth": "2027-04"
       }
     },
     {
@@ -3950,102 +3878,6 @@
       }
     },
     {
-      "id": "b840262bcef223e0616c",
-      "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-02-19T19:35:00-03:00",
-      "returnAt": "2027-02-26T05:40:00-03:00",
-      "price": 404,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 125,
-      "actual": true,
-      "link": "/search/POA1902FLN26021?t=G318030657001803069300000060POAFLN18036204001803624300000065FLNPOA_7c1b0c446c55e91649304280a5aa5aba_5911&search_date=07122026&expected_price_uuid=01a251eb-6847-8040-ad21-072eae315dac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q1zqiD5YpXaB2_r1f3_I9w&expected_price_source=share&expected_price_currency=brl&expected_price=404",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1959",
-        "requestedMonth": "2027-02"
-      }
-    },
-    {
-      "id": "264cd7a97771a00d48bd",
-      "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-03-06T20:35:00-03:00",
-      "returnAt": "2027-03-13T05:50:00-03:00",
-      "price": 407,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 120,
-      "actual": true,
-      "link": "/search/POA0603FLN13031?t=G318043653001804368900000060POAFLN18049170001804920600000060FLNPOA_04244057cfa3690976138d3989d6ed8a_5948&search_date=07122026&expected_price_uuid=01a2506a-a044-8030-a8a0-80009a58d47f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TnzdJ3ift_AlzcJSwaMfzA&expected_price_source=share&expected_price_currency=brl&expected_price=407",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1959",
-        "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "9c04f9c8d52afe8933bf",
-      "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-03-20T20:35:00-03:00",
-      "returnAt": "2027-03-27T05:50:00-03:00",
-      "price": 407,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 120,
-      "actual": true,
-      "link": "/search/POA2003FLN27031?t=G318055749001805578500000060POAFLN18061266001806130200000060FLNPOA_90789b136d356fa69c54c66e16810f13_5948&search_date=07122026&expected_price_uuid=01a2506a-a99e-8031-2859-92d22c315df5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TnzdJ3ift_AlzcJSwaMfzA&expected_price_source=share&expected_price_currency=brl&expected_price=407",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1959",
-        "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "d6bb0b26903cc4a7c698",
-      "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-05-08T07:35:00-03:00",
-      "returnAt": "2027-05-15T19:35:00-03:00",
-      "price": 407,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1060,
-      "actual": true,
-      "link": "/search/POA0805FLN15051?t=G318097617001809774300000210POACGHFLN18104097001810460700000850FLNCGHPOA_d2eb4307efdb08c63e7a77099ec67da9_5948&search_date=07122026&expected_price_uuid=01a2506a-b270-8030-6dd5-5284db6e3f51&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PcoEott2xOMMQ8b_oAoxFw&expected_price_source=share&expected_price_currency=brl&expected_price=407",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1273",
-        "requestedMonth": "2027-05"
-      }
-    },
-    {
       "id": "bb0a3054c06df4c4b9cf",
       "origin": "POA",
       "destination": "FLN",
@@ -4094,11 +3926,11 @@
       }
     },
     {
-      "id": "6e3319df38e4783ef675",
+      "id": "56c97b2159a2f4563b1e",
       "origin": "POA",
       "destination": "FLN",
-      "departureAt": "2027-02-19T19:35:00-03:00",
-      "returnAt": "2027-02-22T05:40:00-03:00",
+      "departureAt": "2027-02-24T19:35:00-03:00",
+      "returnAt": "2027-03-03T05:40:00-03:00",
       "price": 410,
       "currency": "BRL",
       "airline": "G3",
@@ -4107,7 +3939,7 @@
       "foundAt": null,
       "duration": 125,
       "actual": true,
-      "link": "/search/POA1902FLN22021?t=G318030657001803069300000060POAFLN18032748001803278700000065FLNPOA_6b11c043fb06e28c80f2eda8b2f3a59f_5995&search_date=07122026&expected_price_uuid=01a251ea-fbbc-8040-2c2e-dc38a9610fd5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rqWTDLHXjAk58b-p2tPZJA&expected_price_source=share&expected_price_currency=brl&expected_price=410",
+      "link": "/search/POA2402FLN03031?t=G318034977001803501300000060POAFLN18040524001804056300000065FLNPOA_35eefac213700b3b29c9a5905340d381_5911&search_date=14122026&expected_price_uuid=01a274e3-1b6d-8040-207c-8205cd21485d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=q1zqiD5YpXaB2_r1f3_I9w&expected_price_source=share&expected_price_currency=brl&expected_price=410",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
@@ -4214,30 +4046,6 @@
       }
     },
     {
-      "id": "e824be5b5f89f5014738",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2027-02-20T05:30:00-03:00",
-      "returnAt": "2027-02-22T20:20:00-03:00",
-      "price": 431,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 210,
-      "actual": true,
-      "link": "/search/POA2002SAO22021?t=LA18031014001803107400000100POAVCP18033276001803334200000110VCPPOA_ee19daad8d298c9aff1e034485bd066d_6227&search_date=13122026&expected_price_uuid=01a26f34-1080-8040-669c-21579fb4d15c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j8obQxdAszcoAiPcIzL__A&expected_price_source=share&expected_price_currency=brl&expected_price=431",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "VCP",
-        "flightNumber": "2686",
-        "requestedMonth": "2027-02"
-      }
-    },
-    {
       "id": "8382fddac769d039beaf",
       "origin": "POA",
       "destination": "SAO",
@@ -4259,6 +4067,54 @@
         "destinationAirport": "GRU",
         "flightNumber": "1959",
         "requestedMonth": "2027-03"
+      }
+    },
+    {
+      "id": "0baa42bb1fc790308e63",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-02-20T05:30:00-03:00",
+      "returnAt": "2027-02-22T20:20:00-03:00",
+      "price": 433,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 210,
+      "actual": true,
+      "link": "/search/POA2002SAO22021?t=LA18031014001803107400000100POAVCP18033276001803334200000110VCPPOA_ee19daad8d298c9aff1e034485bd066d_6244&search_date=14122026&expected_price_uuid=01a27459-4c55-8040-a175-e7720a50af5e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j8obQxdAszcoAiPcIzL__A&expected_price_source=share&expected_price_currency=brl&expected_price=433",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2686",
+        "requestedMonth": "2027-02"
+      }
+    },
+    {
+      "id": "97ab3e4138821dcfceb4",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2027-02-19T10:25:00-03:00",
+      "returnAt": "2027-02-22T20:20:00-03:00",
+      "price": 434,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 210,
+      "actual": true,
+      "link": "/search/POA1902SAO22021?t=LA18030327001803038700000100POAVCP18033276001803334200000110VCPPOA_8260d0046bec1798f96ef744ec49e426_6316&search_date=09122026&expected_price_uuid=01a25a7e-51a5-8031-6fc0-c6c3f23a6fb5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sG_MOyKzHAUmR4NujZXS-Q&expected_price_source=share&expected_price_currency=brl&expected_price=434",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "VCP",
+        "flightNumber": "2688",
+        "requestedMonth": "2027-02"
       }
     },
     {
@@ -4454,30 +4310,6 @@
       }
     },
     {
-      "id": "e4d1a9b285f8ab313905",
-      "origin": "POA",
-      "destination": "BHZ",
-      "departureAt": "2027-03-06T05:15:00-03:00",
-      "returnAt": "2027-03-13T22:05:00-03:00",
-      "price": 477,
-      "currency": "BRL",
-      "airline": null,
-      "transfers": 0,
-      "returnTransfers": null,
-      "foundAt": "2026-12-07T12:10:56Z",
-      "duration": 270,
-      "actual": true,
-      "link": null,
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/get_latest_prices",
-      "metadata": {
-        "originAirport": null,
-        "destinationAirport": null,
-        "flightNumber": null,
-        "requestedYear": "2026"
-      }
-    },
-    {
       "id": "a929fe42d46528f66fab",
       "origin": "POA",
       "destination": "CWB",
@@ -4523,6 +4355,30 @@
         "destinationAirport": "VCP",
         "flightNumber": "2686",
         "requestedMonth": "2027-05"
+      }
+    },
+    {
+      "id": "42df2d62684fa71c14fb",
+      "origin": "POA",
+      "destination": "BHZ",
+      "departureAt": "2027-04-21T05:15:00-03:00",
+      "returnAt": "2027-04-26T14:30:00-03:00",
+      "price": 489,
+      "currency": "BRL",
+      "airline": null,
+      "transfers": 0,
+      "returnTransfers": null,
+      "foundAt": "2026-12-09T16:11:27Z",
+      "duration": 270,
+      "actual": true,
+      "link": null,
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/get_latest_prices",
+      "metadata": {
+        "originAirport": null,
+        "destinationAirport": null,
+        "flightNumber": null,
+        "requestedYear": "2026"
       }
     },
     {
@@ -4574,27 +4430,27 @@
       }
     },
     {
-      "id": "e68af19cf34b81b12f66",
+      "id": "2cf20be035e43b82a7dd",
       "origin": "POA",
-      "destination": "FLN",
-      "departureAt": "2027-07-10T20:35:00-03:00",
-      "returnAt": "2027-07-17T05:50:00-03:00",
-      "price": 515,
+      "destination": "CWB",
+      "departureAt": "2027-03-06T07:50:00-03:00",
+      "returnAt": "2027-03-13T09:10:00-03:00",
+      "price": 518,
       "currency": "BRL",
       "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
+      "transfers": 1,
+      "returnTransfers": 1,
       "foundAt": null,
-      "duration": 120,
+      "duration": 810,
       "actual": true,
-      "link": "/search/POA1007FLN17071?t=G318152517001815255300000060POAFLN18158034001815807000000060FLNPOA_bb5c7f92869f8ca408b65e0b2e0c8aca_7526&search_date=07122026&expected_price_uuid=01a2506a-b4a4-8031-6315-8c0032046af6&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TnzdJ3ift_AlzcJSwaMfzA&expected_price_source=share&expected_price_currency=brl&expected_price=515",
+      "link": "/search/POA0603CWB13031?t=G318043194001804348200000480POACGHCWB18049290001804948800000330CWBCGHPOA_f4c3b07eb23a9e57b80462fc7f698247_7414&search_date=10122026&expected_price_uuid=01a25ffc-5969-8040-afc5-caa41cdadc1a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HYGZ2-x6Zfs2-FFzFZO4ww&expected_price_source=share&expected_price_currency=brl&expected_price=518",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "FLN",
-        "flightNumber": "1959",
-        "requestedMonth": "2027-07"
+        "destinationAirport": "CWB",
+        "flightNumber": "1273",
+        "requestedMonth": "2027-03"
       }
     },
     {
@@ -5030,6 +4886,30 @@
       }
     },
     {
+      "id": "8732cc124597f41a9559",
+      "origin": "POA",
+      "destination": "CWB",
+      "departureAt": "2027-04-10T08:45:00-03:00",
+      "returnAt": "2027-04-18T05:45:00-03:00",
+      "price": 604,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 150,
+      "actual": true,
+      "link": "/search/POA1004CWB18041?t=LA18073467001807351200000075POACWB18080271001808031600000075CWBPOA_c8048e2ef94123937991ade1b700f725_8799&search_date=08122026&expected_price_uuid=01a25590-b40d-8031-6b74-a193d3701a59&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D61qPGxPSMeMjObUozt6DA&expected_price_source=share&expected_price_currency=brl&expected_price=604",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "CWB",
+        "flightNumber": "4626",
+        "requestedMonth": "2027-04"
+      }
+    },
+    {
       "id": "9a0b0bd5cba0ebc6fb85",
       "origin": "POA",
       "destination": "CWB",
@@ -5075,30 +4955,6 @@
         "destinationAirport": "GIG",
         "flightNumber": "2889",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "5e0b724f0472b076ea5a",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2027-04-29T15:30:00-03:00",
-      "returnAt": "2027-05-04T05:30:00-03:00",
-      "price": 617,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 245,
-      "actual": true,
-      "link": "/search/POA2904RIO04051?t=AD18090126001809019500000115POAGIG18094086001809416400000130GIGPOA_8f40bf4f30a812205de753ee818cc263_9013&search_date=07122026&expected_price_uuid=01a24eb7-9867-8040-6cdf-bd152f41a5ee&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DRhBQnI8aUwBpBPj-cDcng&expected_price_source=share&expected_price_currency=brl&expected_price=617",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "GIG",
-        "flightNumber": "2663",
-        "requestedMonth": "2027-04"
       }
     },
     {
@@ -5390,26 +5246,26 @@
       }
     },
     {
-      "id": "1e7cd6a158de006bbc93",
+      "id": "5c9b37365615eb5c3027",
       "origin": "POA",
       "destination": "SAO",
-      "departureAt": "2027-01-28T20:15:00-03:00",
-      "returnAt": "2027-02-01T22:50:00-03:00",
-      "price": 669,
+      "departureAt": "2027-01-20T20:20:00-03:00",
+      "returnAt": "2027-01-22T16:40:00-03:00",
+      "price": 692,
       "currency": "BRL",
-      "airline": "G3",
+      "airline": "AD",
       "transfers": 0,
-      "returnTransfers": 1,
+      "returnTransfers": 0,
       "foundAt": null,
-      "duration": 575,
+      "duration": 210,
       "actual": true,
-      "link": "/search/POA2801SAO01021?t=G318011673001801173300000100POACGH18015222001801550700000475GRUFLNPOA_08838dd3a8b4d067420427c92b80367d_9771&search_date=07122026&expected_price_uuid=01a25056-42e7-8030-2d27-73abf152827b&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qThV2GhaG5nXV1XbLGC8jA&expected_price_source=share&expected_price_currency=brl&expected_price=669",
+      "link": "/search/POA2001SAO22011?t=AD18004764001800482700000105POAGRU18006360001800642300000105GRUPOA_188679c573f91276c64ed8d9c1f84b73_9990&search_date=15122026&expected_price_uuid=01a2777e-e689-8040-245e-de0636b4a046&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rFTs_zUtDCDiVLre-lv3tQ&expected_price_source=share&expected_price_currency=brl&expected_price=692",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "CGH",
-        "flightNumber": "1287",
+        "destinationAirport": "GRU",
+        "flightNumber": "2863",
         "requestedMonth": "2027-01"
       }
     },
@@ -5462,18 +5318,18 @@
       }
     },
     {
-      "id": "959a0a717b4f325f3119",
+      "id": "fad62f3832a914fc579b",
       "origin": "POA",
       "destination": "VIX",
-      "departureAt": "2027-03-20T09:15:00-03:00",
-      "returnAt": "2027-03-27T03:45:00-03:00",
-      "price": 739,
+      "departureAt": "2027-02-12T16:05:00-03:00",
+      "returnAt": "2027-02-15T09:15:00-03:00",
+      "price": 765,
       "currency": "BRL",
       "airline": null,
       "transfers": 1,
       "returnTransfers": null,
-      "foundAt": "2026-12-07T12:11:26Z",
-      "duration": 865,
+      "foundAt": "2026-12-09T12:13:13Z",
+      "duration": 860,
       "actual": true,
       "link": null,
       "source": "Travelpayouts / Aviasales Data API",
@@ -5606,54 +5462,6 @@
       }
     },
     {
-      "id": "6e56a3ffd0b4b48bab05",
-      "origin": "POA",
-      "destination": "LDB",
-      "departureAt": "2027-03-12T08:05:00-03:00",
-      "returnAt": "2027-03-15T13:25:00-03:00",
-      "price": 816,
-      "currency": "BRL",
-      "airline": null,
-      "transfers": 1,
-      "returnTransfers": null,
-      "foundAt": "2026-12-08T00:06:18Z",
-      "duration": 1040,
-      "actual": true,
-      "link": null,
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/get_latest_prices",
-      "metadata": {
-        "originAirport": null,
-        "destinationAirport": null,
-        "flightNumber": null,
-        "requestedYear": "2026"
-      }
-    },
-    {
-      "id": "dc5405a7fab471f99440",
-      "origin": "POA",
-      "destination": "XAP",
-      "departureAt": "2027-03-20T09:05:00-03:00",
-      "returnAt": "2027-03-27T05:10:00-03:00",
-      "price": 837,
-      "currency": "BRL",
-      "airline": null,
-      "transfers": 1,
-      "returnTransfers": null,
-      "foundAt": "2026-12-07T12:10:22Z",
-      "duration": 1125,
-      "actual": true,
-      "link": null,
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/get_latest_prices",
-      "metadata": {
-        "originAirport": null,
-        "destinationAirport": null,
-        "flightNumber": null,
-        "requestedYear": "2026"
-      }
-    },
-    {
       "id": "9955c0a7f080fa4da61a",
       "origin": "POA",
       "destination": "JOI",
@@ -5699,30 +5507,6 @@
         "destinationAirport": "GRU",
         "flightNumber": "1235",
         "requestedMonth": "2027-07"
-      }
-    },
-    {
-      "id": "93d877a9f151d71a190e",
-      "origin": "POA",
-      "destination": "GYN",
-      "departureAt": "2027-04-10T07:35:00-03:00",
-      "returnAt": "2027-04-17T10:00:00-03:00",
-      "price": 846,
-      "currency": "BRL",
-      "airline": null,
-      "transfers": 1,
-      "returnTransfers": null,
-      "foundAt": "2026-12-07T12:10:40Z",
-      "duration": 575,
-      "actual": true,
-      "link": null,
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/get_latest_prices",
-      "metadata": {
-        "originAirport": null,
-        "destinationAirport": null,
-        "flightNumber": null,
-        "requestedYear": "2026"
       }
     },
     {
@@ -5846,60 +5630,84 @@
       }
     },
     {
-      "id": "20dbdf9ec4a6b6184f4b",
+      "id": "2147d6d11076f5626751",
       "origin": "POA",
       "destination": "RIO",
-      "departureAt": "2027-01-07T10:05:00-03:00",
-      "returnAt": "2027-01-14T05:30:00-03:00",
-      "price": 985,
+      "departureAt": "2027-01-19T17:10:00-03:00",
+      "returnAt": "2027-01-26T11:00:00-03:00",
+      "price": 949,
       "currency": "BRL",
       "airline": "AD",
       "transfers": 1,
       "returnTransfers": 0,
       "foundAt": null,
-      "duration": 350,
+      "duration": 400,
       "actual": true,
-      "link": "/search/POA0701RIO14011?t=AD17993163001799329500000220POACGHSDU17999046001799912400000130GIGPOA_d8736e6332348d29ff9012def9f8623b_14382&search_date=07122026&expected_price_uuid=01a2511b-5014-8030-a1d3-2cd16468d689&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VrKPpio6QB3Wa-5t_V58VA&expected_price_source=share&expected_price_currency=brl&expected_price=985",
+      "link": "/search/POA1901RIO26011?t=AD18003786001800394800000270POAGRUSDU18009612001800969000000130GIGPOA_4f631155ef53caa2f0696812acfbb965_13686&search_date=14122026&expected_price_uuid=01a27611-0ce7-8040-a047-a66e95459115&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wLVgfPAChjvhalAUB4ol_w&expected_price_source=share&expected_price_currency=brl&expected_price=949",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
         "destinationAirport": "SDU",
-        "flightNumber": "6033",
+        "flightNumber": "4453",
         "requestedMonth": "2027-01"
       }
     },
     {
-      "id": "a4c544c4d7088605dbed",
+      "id": "1de24434b470b8c2cefd",
       "origin": "POA",
       "destination": "RIO",
-      "departureAt": "2027-02-03T15:25:00-03:00",
-      "returnAt": "2027-02-15T08:05:00-03:00",
-      "price": 985,
+      "departureAt": "2027-02-03T10:40:00-03:00",
+      "returnAt": "2027-02-15T11:05:00-03:00",
+      "price": 963,
       "currency": "BRL",
       "airline": "G3",
       "transfers": 1,
-      "returnTransfers": 2,
+      "returnTransfers": 1,
       "foundAt": null,
-      "duration": 910,
+      "duration": 810,
       "actual": true,
-      "link": "/search/POA0302RIO15021?t=LA18016683001801684500000270POACGHGIG18026787001802717100000640GIGCWBCGHPOA_ae32ee2a82b6925d74a6871c07983550_14237&search_date=14122026&expected_price_uuid=01a271fe-7ddf-8030-e314-ee1a9996b5f4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vDV1jewCQ4Kka2xMSJ-w7g&expected_price_source=share&expected_price_currency=brl&expected_price=985",
+      "link": "/search/POA0302RIO15021?t=G318016512001801664100000215POACGHSDU18026895001802725200000595GIGCWBPOA_341325a95fdd7775106db089e9991518_13893&search_date=15122026&expected_price_uuid=01a27725-bc8c-8031-2059-419a81eb7daa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nh1u_XU88RMBCK6vIbqCtQ&expected_price_source=share&expected_price_currency=brl&expected_price=963",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "GIG",
-        "flightNumber": "1283",
+        "destinationAirport": "SDU",
+        "flightNumber": "1277",
         "requestedMonth": "2027-02"
       }
     },
     {
-      "id": "9a9abe382a4ee5d4acb2",
+      "id": "124aac49f9901b43ce17",
+      "origin": "POA",
+      "destination": "GYN",
+      "departureAt": "2027-04-09T20:20:00-03:00",
+      "returnAt": "2027-04-14T04:40:00-03:00",
+      "price": 971,
+      "currency": "BRL",
+      "airline": null,
+      "transfers": 1,
+      "returnTransfers": null,
+      "foundAt": "2026-12-09T12:13:20Z",
+      "duration": 1045,
+      "actual": true,
+      "link": null,
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/get_latest_prices",
+      "metadata": {
+        "originAirport": null,
+        "destinationAirport": null,
+        "flightNumber": null,
+        "requestedYear": "2026"
+      }
+    },
+    {
+      "id": "a645b652172960b55b6e",
       "origin": "POA",
       "destination": "RIO",
       "departureAt": "2027-02-02T08:25:00-03:00",
       "returnAt": "2027-02-14T06:55:00-03:00",
-      "price": 1016,
+      "price": 1021,
       "currency": "BRL",
       "airline": "AD",
       "transfers": 0,
@@ -5907,7 +5715,7 @@
       "foundAt": null,
       "duration": 350,
       "actual": true,
-      "link": "/search/POA0202RIO14021?t=AD18015567001801563600000115POAGIG18025881001802602200000235SDUCGHPOA_1c1fbc1cc3d4461efbaa9dd3531a4908_14688&search_date=14122026&expected_price_uuid=01a27202-1637-8040-213e-7dbc604aa835&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JsPQqc1xV5xephK9LOwIAg&expected_price_source=share&expected_price_currency=brl&expected_price=1016",
+      "link": "/search/POA0202RIO14021?t=AD18015567001801563600000115POAGIG18025881001802602200000235SDUCGHPOA_1c1fbc1cc3d4461efbaa9dd3531a4908_14688&search_date=14122026&expected_price_uuid=01a27202-1637-8040-213e-7dbc604aa835&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=JsPQqc1xV5xephK9LOwIAg&expected_price_source=share&expected_price_currency=brl&expected_price=1021",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
@@ -5938,30 +5746,6 @@
         "originAirport": "POA",
         "destinationAirport": "SDU",
         "flightNumber": "2909",
-        "requestedMonth": "2027-01"
-      }
-    },
-    {
-      "id": "41e1b561934a6006e6dc",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2027-01-21T05:35:00-03:00",
-      "returnAt": "2027-01-21T19:00:00-03:00",
-      "price": 1036,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 520,
-      "actual": true,
-      "link": "/search/POA2101RIO21011?t=AD18005097001800528300000310POAVCPSDU18005580001800570600000210SDUGRUPOA_7f6476124967a5dfa09b7a1767a8fed2_15159&search_date=07122026&expected_price_uuid=01a251f2-ec94-8031-6ca5-367c7f5224ef&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h9Q01ghTFFlCsOv52-7nbA&expected_price_source=share&expected_price_currency=brl&expected_price=1036",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "SDU",
-        "flightNumber": "2686",
         "requestedMonth": "2027-01"
       }
     },
@@ -6011,6 +5795,30 @@
         "destinationAirport": null,
         "flightNumber": null,
         "requestedYear": "2026"
+      }
+    },
+    {
+      "id": "42a2859fe20f2c499d90",
+      "origin": "POA",
+      "destination": "RIO",
+      "departureAt": "2027-02-06T05:40:00-03:00",
+      "returnAt": "2027-02-14T04:15:00-03:00",
+      "price": 1054,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 0,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 370,
+      "actual": true,
+      "link": "/search/POA0602RIO14021?t=LA18018924001801899300000115POAGIG18025785001802593800000255GIGGRUPOA_74084db259e54cae1ceb27764a0ba9e8_15202&search_date=14122026&expected_price_uuid=01a276ef-8e37-8030-e640-ca56e6aafaee&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KTV3vS1ajIkBWtxgOzasNg&expected_price_source=share&expected_price_currency=brl&expected_price=1054",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "GIG",
+        "flightNumber": "4558",
+        "requestedMonth": "2027-02"
       }
     },
     {
@@ -6134,30 +5942,6 @@
       }
     },
     {
-      "id": "4a79614ba57b62b5c03a",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2027-02-06T05:05:00-03:00",
-      "returnAt": "2027-02-14T06:55:00-03:00",
-      "price": 1203,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1145,
-      "actual": true,
-      "link": "/search/POA0602RIO14021?t=G318018903001801944900000910POABSBGIG18025881001802602200000235SDUCGHPOA_3cdffbdba41b3d760e66392bb8aaeccf_17372&search_date=13122026&expected_price_uuid=01a271c7-ba99-8030-63e4-dece558a5d62&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZwV4iqgJtBAnn-7XjYqZMg&expected_price_source=share&expected_price_currency=brl&expected_price=1203",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "GIG",
-        "flightNumber": "1797",
-        "requestedMonth": "2027-02"
-      }
-    },
-    {
       "id": "46b6935c0576a891ce0b",
       "origin": "POA",
       "destination": "REC",
@@ -6203,54 +5987,6 @@
         "destinationAirport": "GRU",
         "flightNumber": "1241",
         "requestedMonth": "2027-01"
-      }
-    },
-    {
-      "id": "a71f6ffda919737f4737",
-      "origin": "POA",
-      "destination": "IGU",
-      "departureAt": "2027-07-10T10:20:00-03:00",
-      "returnAt": "2027-07-17T12:30:00-03:00",
-      "price": 1252,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 150,
-      "actual": true,
-      "link": "/search/POA1007IGU17071?t=G318152148001815219600000080POAIGU18158274001815831600000070IGUPOA_6ad986c5394a3da725a3b4d3338108ff_18289&search_date=07122026&expected_price_uuid=01a25069-4cdc-8030-e646-bcd61ef5e810&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ded6XIJ39gi3DqBixPTGFg&expected_price_source=share&expected_price_currency=brl&expected_price=1252",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/grouped_prices",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "IGU",
-        "flightNumber": "2132",
-        "requestedMonth": "2027-07"
-      }
-    },
-    {
-      "id": "9623b6ad7a3acafedbed",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2027-07-10T19:55:00-03:00",
-      "returnAt": "2027-07-17T17:15:00-03:00",
-      "price": 1258,
-      "currency": "BRL",
-      "airline": "LA",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 245,
-      "actual": true,
-      "link": "/search/POA1007SDU17071?t=LA18152493001815256800000125POASDU18158445001815851700000120SDUPOA_68d2da1db167661acc94c74db1fb305d_18381&search_date=07122026&expected_price_uuid=01a2506a-41b4-8030-6b34-6454ea1c05de&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nfWyJw3w2FqavXg5tqasJw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=brl&expected_price=1258",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/grouped_prices",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "SDU",
-        "flightNumber": "3973",
-        "requestedMonth": "2027-07"
       }
     },
     {
@@ -6350,6 +6086,54 @@
       }
     },
     {
+      "id": "6ea1584840a075680ce2",
+      "origin": "POA",
+      "destination": "SAO",
+      "departureAt": "2026-12-24T17:10:00-03:00",
+      "returnAt": "2026-12-26T06:55:00-03:00",
+      "price": 1335,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 0,
+      "returnTransfers": 0,
+      "foundAt": null,
+      "duration": 205,
+      "actual": true,
+      "link": "/search/POA2412SAO26121?t=AD17981322001798138500000105POAGRU17982681001798274100000100CGHPOA_6e9aa59980399ae7ca0ce6843307989a_19250&search_date=14122026&expected_price_uuid=01a27456-a504-8040-234f-59a59cc7c3ec&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=F7oPW37msnctfJBbdy2EOQ&expected_price_source=share&expected_price_currency=brl&expected_price=1335",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "GRU",
+        "flightNumber": "4453",
+        "requestedMonth": "2026-12"
+      }
+    },
+    {
+      "id": "e3573dcfa982e14eee40",
+      "origin": "POA",
+      "destination": "REC",
+      "departureAt": "2027-10-20T15:00:00-03:00",
+      "returnAt": "2027-10-26T12:45:00-03:00",
+      "price": 1440,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 2315,
+      "actual": true,
+      "link": "/search/POA2010REC26101?t=LA18240444001824113700001155POACGHREC18245547001824624300001160RECCGHPOA_056cc98149cb1d122e9dd44146a7d3aa_20713&search_date=14122026&expected_price_uuid=01a2720a-8ba5-8040-276b-6cbcaf7a5773&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EpYnj0Vya4bPnylZECsj2w&expected_price_source=share&expected_price_currency=brl&expected_price=1440",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "REC",
+        "flightNumber": "3157",
+        "requestedMonth": "2027-10"
+      }
+    },
+    {
       "id": "395795332222c0550c1f",
       "origin": "POA",
       "destination": "FOR",
@@ -6371,30 +6155,6 @@
         "destinationAirport": null,
         "flightNumber": null,
         "requestedYear": "2026"
-      }
-    },
-    {
-      "id": "94ee2da4adecbc46a923",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2027-07-10T12:00:00-03:00",
-      "returnAt": "2027-07-17T10:15:00-03:00",
-      "price": 1503,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 605,
-      "actual": true,
-      "link": "/search/POA1007GIG17071?t=LA18152208001815249600000480POACGHVIXGIG18158193001815826800000125GIGPOA_82dc850f8a4be97f084265a81af32ea5_21957&search_date=07122026&expected_price_uuid=01a2506a-41b4-8030-6b34-6454ea1c05de&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=K7vq5QeE4DjA9pSQQ8CFSQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=brl&expected_price=1503",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/grouped_prices",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "GIG",
-        "flightNumber": "1279",
-        "requestedMonth": "2027-07"
       }
     },
     {
@@ -6470,6 +6230,30 @@
       }
     },
     {
+      "id": "f46a1003ff97c85cde5d",
+      "origin": "POA",
+      "destination": "MCZ",
+      "departureAt": "2027-02-19T11:05:00-03:00",
+      "returnAt": "2027-02-26T05:05:00-03:00",
+      "price": 1627,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 915,
+      "actual": true,
+      "link": "/search/POA1902MCZ26021?t=LA18030351001803067200000535POAGRUMCZ18036183001803641100000380MCZBSBPOA_3e7aa499a5db0560d801d1c75c8850f7_23476&search_date=09122026&expected_price_uuid=01a25c71-2b72-8030-2435-d15a67ffc168&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GLKLQHh8AfVFDhRslVPvKw&expected_price_source=share&expected_price_currency=brl&expected_price=1627",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "MCZ",
+        "flightNumber": "4597",
+        "requestedMonth": "2027-02"
+      }
+    },
+    {
       "id": "b2d745f179228ff86d0e",
       "origin": "POA",
       "destination": "FOR",
@@ -6484,6 +6268,54 @@
       "duration": 1530,
       "actual": true,
       "link": "/search/POA2301FOR30011?t=LA18007368001800758100000355POAVCPFOR18013431001801413600001175FORGRUPOA_74de88f99ce8f8473c7285e08a844851_23833&search_date=12122026&expected_price_uuid=01a269a4-45d2-8040-ad4f-0d15e6619f98&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CqiPl845JFzG17BC-yZdhw&expected_price_source=share&expected_price_currency=brl&expected_price=1650",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "FOR",
+        "flightNumber": "2699",
+        "requestedMonth": "2027-01"
+      }
+    },
+    {
+      "id": "e9a2e71b017c3f23cb55",
+      "origin": "POA",
+      "destination": "REC",
+      "departureAt": "2027-10-08T15:00:00-03:00",
+      "returnAt": "2027-10-14T18:05:00-03:00",
+      "price": 1667,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 2295,
+      "actual": true,
+      "link": "/search/POA0810REC14101?t=LA18230076001823076900001155POACGHREC18235371001823605500001140RECGRUPOA_3c38201069e594b2a26a605862dc6e8c_23965&search_date=14122026&expected_price_uuid=01a27207-f02c-8040-2a25-08ca751184bb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=iMgosuoFN6qGC9NnSJkRPw&expected_price_source=share&expected_price_currency=brl&expected_price=1667",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "REC",
+        "flightNumber": "3157",
+        "requestedMonth": "2027-10"
+      }
+    },
+    {
+      "id": "84d3c3d54d8dd4cdd0f7",
+      "origin": "POA",
+      "destination": "FOR",
+      "departureAt": "2027-01-24T20:40:00-03:00",
+      "returnAt": "2027-01-31T05:40:00-03:00",
+      "price": 1725,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 2205,
+      "actual": true,
+      "link": "/search/POA2401FOR31011?t=AD18008232001800896700001225POAVCPFOR18013740001801432800000980FORRECPOA_2b3ade67f967f5e45492983f8465c972_24866&search_date=14122026&expected_price_uuid=01a2744b-0883-8040-a1eb-fd27ce9d9ebc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rSy8pB76_w3-nHdNr3B1KQ&expected_price_source=share&expected_price_currency=brl&expected_price=1725",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
@@ -6518,54 +6350,6 @@
       }
     },
     {
-      "id": "06f8c8f101bc83df3e6d",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2026-12-18T12:40:00-03:00",
-      "returnAt": "2026-12-22T17:55:00-03:00",
-      "price": 1771,
-      "currency": "BRL",
-      "airline": "LA",
-      "transfers": 0,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1310,
-      "actual": true,
-      "link": "/search/POA1812SAO22121?t=LA17975976001797603000000090POACGH17979621001798035300001220GRUFLNPOA_63cd953de3f51245d99c9651773bca78_25882&search_date=07122026&expected_price_uuid=01a25085-faeb-8030-2d4f-1b73631c75ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=NNLLEQciuD4U5NYWq2JWqg&expected_price_source=share&expected_price_currency=brl&expected_price=1771",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "CGH",
-        "flightNumber": "3159",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
-      "id": "208d26d155aeb9a58405",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2026-12-17T07:50:00-03:00",
-      "returnAt": "2026-12-19T06:45:00-03:00",
-      "price": 1801,
-      "currency": "BRL",
-      "airline": "LA",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 760,
-      "actual": true,
-      "link": "/search/POA1712SAO19121?t=LA17974938001797512400000310POACWBCGH17976627001797689700000450CGHFLNPOA_78b31451e0f22187687ef3d5f8484c4e_26352&search_date=07122026&expected_price_uuid=01a25269-4e42-8030-acf9-9b4d27a61b4d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dHCIZfxLn7Egqex6Tm_ALQ&expected_price_source=share&expected_price_currency=brl&expected_price=1801",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "CGH",
-        "flightNumber": "3002",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
       "id": "294c6f9528008bfa4819",
       "origin": "POA",
       "destination": "BUE",
@@ -6587,30 +6371,6 @@
         "destinationAirport": "AEP",
         "flightNumber": "8128",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "fdc4fdcf75237681bfd4",
-      "origin": "POA",
-      "destination": "SAO",
-      "departureAt": "2026-12-21T13:20:00-03:00",
-      "returnAt": "2026-12-28T11:15:00-03:00",
-      "price": 1842,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 205,
-      "actual": true,
-      "link": "/search/POA2112SAO28121?t=G317978592001797865200000100POACGH17984565001798462800000105CGHPOA_47fcc9bd911681d9f87dcf3948caf862_26756&search_date=08122026&expected_price_uuid=01a253f0-888c-8030-2315-1bd075c09ad9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=nS-By7jZt7NDwGz4dOMn2w&expected_price_source=share&expected_price_currency=brl&expected_price=1842",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "CGH",
-        "flightNumber": "1281",
-        "requestedMonth": "2026-12"
       }
     },
     {
@@ -6854,30 +6614,6 @@
       }
     },
     {
-      "id": "dcf3419fad9979729d0e",
-      "origin": "POA",
-      "destination": "MVD",
-      "departureAt": "2026-12-14T11:05:00-03:00",
-      "returnAt": "2026-12-18T14:00:00-03:00",
-      "price": 1937,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 0,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 190,
-      "actual": true,
-      "link": "/search/POA1412MVD18121?t=AD17972463001797252300000100POAMVD17976024001797607800000090MVDPOA_0a1975b884df5063210479e58ba500f0_27985&search_date=08122026&expected_price_uuid=01a25627-449c-8040-6414-09a76a049ee5&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZjNqU_vedMwobO-ycnYouQ&expected_price_source=share&expected_price_currency=brl&expected_price=1937",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MVD",
-        "flightNumber": "8745",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
       "id": "d6ff1bb235fe6f1a8d93",
       "origin": "POA",
       "destination": "BUE",
@@ -6899,30 +6635,6 @@
         "destinationAirport": "AEP",
         "flightNumber": "4539",
         "requestedMonth": "2027-01"
-      }
-    },
-    {
-      "id": "cb511d35d41a35f112e7",
-      "origin": "POA",
-      "destination": "RIO",
-      "departureAt": "2026-12-29T05:35:00-03:00",
-      "returnAt": "2027-01-02T07:45:00-03:00",
-      "price": 1940,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 1,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 1215,
-      "actual": true,
-      "link": "/search/POA2912RIO02011?t=AD17985225001798561200000645POAVCPGIG17988759001798910100000570SDUVCPCNFPOA_0011479c19af87ffcb2fde6a308beae0_28389&search_date=07122026&expected_price_uuid=01a251a9-10a2-8040-6280-fd360b132b92&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KuNKPi4V7r93ZgZGfK-0Qw&expected_price_source=share&expected_price_currency=brl&expected_price=1940",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "GIG",
-        "flightNumber": "2686",
-        "requestedMonth": "2026-12"
       }
     },
     {
@@ -7379,54 +7091,6 @@
         "destinationAirport": null,
         "flightNumber": null,
         "requestedYear": "2026"
-      }
-    },
-    {
-      "id": "6a044e606faa8cd3a4b0",
-      "origin": "POA",
-      "destination": "MVD",
-      "departureAt": "2027-07-10T08:45:00-03:00",
-      "returnAt": "2027-07-17T19:25:00-03:00",
-      "price": 2129,
-      "currency": "BRL",
-      "airline": "AR",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 2115,
-      "actual": true,
-      "link": "/search/POA1007MVD17071?t=AR18152091001815245100000600POAAEPMVD18158523001815943200001515MVDAEPPOA_4a22c531aa8c2839b978d1087906d1bf_31106&search_date=07122026&expected_price_uuid=01a2506a-e22a-8030-a30b-7773e05c5410&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pEPEn-t7QWpGqrYGTx-euw&expected_price_source=share&expected_price_currency=brl&expected_price=2129",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/grouped_prices",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MVD",
-        "flightNumber": "1231",
-        "requestedMonth": "2027-07"
-      }
-    },
-    {
-      "id": "30ae09557fbd0df3b8dd",
-      "origin": "POA",
-      "destination": "BUE",
-      "departureAt": "2027-03-10T15:15:00-03:00",
-      "returnAt": "2027-03-20T05:50:00-03:00",
-      "price": 2135,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 0,
-      "foundAt": null,
-      "duration": 1140,
-      "actual": true,
-      "link": "/search/POA1003BUE20031?t=G318046917001804754100001040POAGIGAEP18055218001805527800000100AEPPOA_93ee0ba2d2e8cce0a1b392a122b8335e_31183&search_date=07122026&expected_price_uuid=01a25055-8d83-8030-e3d4-fdb651e753a8&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=78eh5Qv8RTN73VwMDG5sPw&expected_price_source=share&expected_price_currency=brl&expected_price=2135",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "AEP",
-        "flightNumber": "2073",
-        "requestedMonth": "2027-03"
       }
     },
     {
@@ -8030,6 +7694,30 @@
       }
     },
     {
+      "id": "4a7fe3dcf46c0d9cee5a",
+      "origin": "POA",
+      "destination": "SCL",
+      "departureAt": "2027-01-12T06:05:00-03:00",
+      "returnAt": "2027-01-17T11:15:00-03:00",
+      "price": 2417,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 1,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 995,
+      "actual": true,
+      "link": "/search/POA1201SCL17011?t=JA17997339001799755800000365POAFLNSCL18001845001800222300000630SCLFLNGRUPOA_221bc99df0e084ee06a85fcd57691eed_34867&search_date=15122026&expected_price_uuid=01a27756-f831-8030-6550-836187e89c69&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QGsC7NfH2kXh4TXmeJVQ7w&expected_price_source=share&expected_price_currency=brl&expected_price=2417",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "SCL",
+        "flightNumber": "2105",
+        "requestedMonth": "2027-01"
+      }
+    },
+    {
       "id": "38af790189daa01cc4bc",
       "origin": "POA",
       "destination": "FEN",
@@ -8294,30 +7982,6 @@
       }
     },
     {
-      "id": "2e9caa838399129417fb",
-      "origin": "POA",
-      "destination": "REC",
-      "departureAt": "2026-12-22T00:20:00-03:00",
-      "returnAt": "2027-01-20T04:00:00-03:00",
-      "price": 2506,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1390,
-      "actual": true,
-      "link": "/search/POA2212REC20011?t=LA17978988001797929100000505POASSAREC18004176001800470700000885RECCGHPOA_2f325f2f81b619d9eed55c3deab66f71_36560&search_date=07122026&expected_price_uuid=01a24dce-7c85-8030-a498-341f2ffc14ea&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L38COWLN9DZquD62WiyMZg&expected_price_source=share&expected_price_currency=brl&expected_price=2506",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "REC",
-        "flightNumber": "9100",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
       "id": "c974ad2c957698e395cd",
       "origin": "POA",
       "destination": "FEN",
@@ -8339,30 +8003,6 @@
         "destinationAirport": "FEN",
         "flightNumber": "3427",
         "requestedMonth": "2027-03"
-      }
-    },
-    {
-      "id": "06bd747b342b0004d774",
-      "origin": "POA",
-      "destination": "PVH",
-      "departureAt": "2026-12-31T10:50:00-03:00",
-      "returnAt": "2027-01-07T02:55:00-04:00",
-      "price": 2528,
-      "currency": "BRL",
-      "airline": "LA",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 1160,
-      "actual": true,
-      "link": "/search/POA3112PVH07011?t=LA17987142001798732800000370POAGRUPVH17992905001799341500000790PVHGRUPOA_2b7204aeffee7f33e71399374fdc877e_36505&search_date=12122026&expected_price_uuid=01a26b67-a83b-8030-25ec-ac5cc6ad7816&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=511z-YK8qXChHGFYsaTb4Q&expected_price_source=share&expected_price_currency=brl&expected_price=2528",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "PVH",
-        "flightNumber": "3417",
-        "requestedMonth": "2026-12"
       }
     },
     {
@@ -8558,27 +8198,27 @@
       }
     },
     {
-      "id": "04f9d831c4c9af7bdd89",
+      "id": "0ca6390317fc4cf04a5b",
       "origin": "POA",
-      "destination": "SCL",
-      "departureAt": "2027-01-12T06:05:00-03:00",
-      "returnAt": "2027-01-17T07:45:00-03:00",
-      "price": 2590,
+      "destination": "PVH",
+      "departureAt": "2026-12-31T10:50:00-03:00",
+      "returnAt": "2027-01-07T02:55:00-04:00",
+      "price": 2585,
       "currency": "BRL",
-      "airline": "G3",
+      "airline": "LA",
       "transfers": 1,
       "returnTransfers": 1,
       "foundAt": null,
-      "duration": 955,
+      "duration": 1500,
       "actual": true,
-      "link": "/search/POA1201SCL17011?t=H217997339001799764500000510POAFLNSCL18001719001800198600000445SCLGRUPOA_aa19fd625e750146c3e143cd9cc284b2_36918&search_date=10122026&expected_price_uuid=01a25d8f-26e4-8030-eb08-91f2912bf517&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nm31Vqrkh6l9Coo3IxxnYw&expected_price_source=share&expected_price_currency=brl&expected_price=2590",
+      "link": "/search/POA3112PVH07011?t=LA17987142001798732800000370POAGRUPVH17992905001799361900001130PVHGRUCGHPOA_99f6f3d9a0c3ad13715e19698a5e08e5_37267&search_date=14122026&expected_price_uuid=01a275b6-524c-8030-2258-ff601dfb1bdf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3BBu_en3yNw7QBv3sZb9qA&expected_price_source=share&expected_price_currency=brl&expected_price=2585",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "SCL",
-        "flightNumber": "2105",
-        "requestedMonth": "2027-01"
+        "destinationAirport": "PVH",
+        "flightNumber": "3417",
+        "requestedMonth": "2026-12"
       }
     },
     {
@@ -8602,6 +8242,30 @@
         "originAirport": "POA",
         "destinationAirport": "FEN",
         "flightNumber": "4151",
+        "requestedMonth": "2027-01"
+      }
+    },
+    {
+      "id": "dda77986f65e7f8eb9e4",
+      "origin": "POA",
+      "destination": "FEN",
+      "departureAt": "2027-01-28T21:50:00-03:00",
+      "returnAt": "2027-02-01T15:45:00-02:00",
+      "price": 2616,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 2,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 2050,
+      "actual": true,
+      "link": "/search/POA2801FEN01021?t=AD18011730001801237800001020POAGRURECFEN18014967001801554900001030FENRECGRUPOA_d11a6dc9db480402205dd78ac1506cc0_38041&search_date=09122026&expected_price_uuid=01a25a7e-189a-8030-69ef-74c386888d74&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5eiPq09BUvFaPb3X7VVVNA&expected_price_source=share&expected_price_currency=brl&expected_price=2616",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "FEN",
+        "flightNumber": "2940",
         "requestedMonth": "2027-01"
       }
     },
@@ -8822,6 +8486,30 @@
       }
     },
     {
+      "id": "37e6213ec5f6e870af1d",
+      "origin": "POA",
+      "destination": "JPA",
+      "departureAt": "2026-12-26T20:10:00-03:00",
+      "returnAt": "2027-01-14T02:05:00-03:00",
+      "price": 2983,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 1910,
+      "actual": true,
+      "link": "/search/POA2612JPA14011?t=AD17983158001798408500001545POAGRUJPA17998923001799914200000365JPAVCPPOA_7df7077dfaf26e8a9234f2150ef6b228_43040&search_date=15122026&expected_price_uuid=01a27719-583d-8030-2ad9-4d2fa5f3fdaf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xwRM3ngwICD_OEzeHXOexA&expected_price_source=share&expected_price_currency=brl&expected_price=2983",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "JPA",
+        "flightNumber": "4526",
+        "requestedMonth": "2026-12"
+      }
+    },
+    {
       "id": "2464487dab30ed6e0c34",
       "origin": "POA",
       "destination": "FEN",
@@ -8870,27 +8558,27 @@
       }
     },
     {
-      "id": "e645047979361fba018e",
+      "id": "e6c21fec7ac6bab21c6f",
       "origin": "POA",
-      "destination": "FEN",
-      "departureAt": "2027-01-22T05:35:00-03:00",
-      "returnAt": "2027-01-25T16:30:00-02:00",
-      "price": 3170,
+      "destination": "PTY",
+      "departureAt": "2027-03-10T01:40:00-03:00",
+      "returnAt": "2027-03-20T15:15:00-05:00",
+      "price": 3184,
       "currency": "BRL",
-      "airline": "AD",
-      "transfers": 2,
-      "returnTransfers": 1,
+      "airline": "CM",
+      "transfers": 0,
+      "returnTransfers": 0,
       "foundAt": null,
-      "duration": 940,
+      "duration": 852,
       "actual": true,
-      "link": "/search/POA2201FEN25011?t=AD18005961001800633000000555POAVCPRECFEN18008946001800914100000385FENRECPOA_8d74ca68757188eb57b31f15e3be623b_46309&search_date=07122026&expected_price_uuid=01a25056-2f66-8030-ed37-f7caf8e001d4&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5WXGJGw7iw8b-DyeDGDAIg&expected_price_source=share&expected_price_currency=brl&expected_price=3170",
+      "link": "/search/POA1003PTY20031?t=G318046428001804660920000422POAPTY18055557001805588700000430PTYPOA_ea6bb379697e9b49a0f35ec44121ae9d_46297&search_date=09122026&expected_price_uuid=01a25a7d-d91b-8030-a2f6-462648b8c1a0&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=XZ5oj3KYZbqB8QzJ19zmcA&expected_price_source=share&expected_price_currency=brl&expected_price=3184",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "FEN",
-        "flightNumber": "2686",
-        "requestedMonth": "2027-01"
+        "destinationAirport": "PTY",
+        "flightNumber": "6920",
+        "requestedMonth": "2027-03"
       }
     },
     {
@@ -8939,6 +8627,30 @@
         "destinationAirport": "EZE",
         "flightNumber": "2089",
         "requestedMonth": "2026-12"
+      }
+    },
+    {
+      "id": "4bcd29460c731b104dc0",
+      "origin": "POA",
+      "destination": "PRA",
+      "departureAt": "2027-01-15T07:15:00-03:00",
+      "returnAt": "2027-01-29T14:30:00-03:00",
+      "price": 3269,
+      "currency": "BRL",
+      "airline": "LA",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 1435,
+      "actual": true,
+      "link": "/search/POA1501PRA29011?t=LA17999973001800021600000405POAAEPPRA18012330001801294800001030PRAAEPPOA_b3c67e25f15f345ad0f0d97b99ba6c4a_47126&search_date=14122026&expected_price_uuid=01a27545-7cd3-8040-22b1-d43478c838c6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9V89diA8hpHHzhkDA3qqMQ&expected_price_source=share&expected_price_currency=brl&expected_price=3269",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "PRA",
+        "flightNumber": "8128",
+        "requestedMonth": "2027-01"
       }
     },
     {
@@ -9014,78 +8726,6 @@
       }
     },
     {
-      "id": "76a5f769d081e07d197f",
-      "origin": "POA",
-      "destination": "ORL",
-      "departureAt": "2027-05-07T11:10:00-03:00",
-      "returnAt": "2027-05-14T23:40:00-04:00",
-      "price": 3774,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 3030,
-      "actual": true,
-      "link": "/search/POA0705ORL14051?t=AV18096882001809783300001645POAGRUBOGMCO18103380001810424700001385MCOBOGGIGPOA_6faf4e42494e81c3766c7a9aa49ae0ac_54794&search_date=08122026&expected_price_uuid=01a252f6-881d-8040-28be-dd186b4e623c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=fISeY-8Lf8GnHQ5WiE6ihQ&expected_price_source=share&expected_price_currency=brl&expected_price=3774",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MCO",
-        "flightNumber": "4756",
-        "requestedMonth": "2027-05"
-      }
-    },
-    {
-      "id": "ddd5a2cc8a8973ab1521",
-      "origin": "POA",
-      "destination": "ORL",
-      "departureAt": "2027-05-04T10:05:00-03:00",
-      "returnAt": "2027-05-14T23:40:00-04:00",
-      "price": 3878,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 3095,
-      "actual": true,
-      "link": "/search/POA0405ORL14051?t=AV18094251001809524100001710POAGIGBOGMCO18103380001810424700001385MCOBOGGIGPOA_17e1b0ec263e020ef34473342448e129_56305&search_date=08122026&expected_price_uuid=01a252f7-46dc-8040-a248-a9dfb3329041&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=v4O7YcT1SZjofjR6pmaUJQ&expected_price_source=share&expected_price_currency=brl&expected_price=3878",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MCO",
-        "flightNumber": "2687",
-        "requestedMonth": "2027-05"
-      }
-    },
-    {
-      "id": "12255fef6605fb27e5b2",
-      "origin": "POA",
-      "destination": "ORL",
-      "departureAt": "2027-05-02T19:30:00-03:00",
-      "returnAt": "2027-05-14T23:40:00-04:00",
-      "price": 3996,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 2530,
-      "actual": true,
-      "link": "/search/POA0205ORL14051?t=AV18092862001809351300001145POAGRUBOGMCO18103380001810424700001385MCOBOGGIGPOA_86825c7d17b36eaadfdbc0b17843b172_58029&search_date=08122026&expected_price_uuid=01a252f5-68a1-8040-2477-e5d71d53abbc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TNh9tqdaOz1mEt2WwtX5sQ&expected_price_source=share&expected_price_currency=brl&expected_price=3996",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MCO",
-        "flightNumber": "1239",
-        "requestedMonth": "2027-05"
-      }
-    },
-    {
       "id": "0beb4754a2f3706cab08",
       "origin": "POA",
       "destination": "PTY",
@@ -9107,30 +8747,6 @@
         "destinationAirport": "PTY",
         "flightNumber": "885",
         "requestedMonth": "2027-02"
-      }
-    },
-    {
-      "id": "75ac481e55f402313d42",
-      "origin": "POA",
-      "destination": "MIA",
-      "departureAt": "2027-01-20T19:40:00-03:00",
-      "returnAt": "2027-02-03T06:55:00-05:00",
-      "price": 4630,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 2965,
-      "actual": true,
-      "link": "/search/POA2001MIA03021?t=AV18004740001800550800001400POAGRUBOGMIA18016377001801738800001565MIABOGGRUPOA_05a64175290e50c0eb8b8f28da74c5bd_66870&search_date=13122026&expected_price_uuid=01a26d17-eb9b-8030-2aa8-f8cbfb48a7a3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=X3AI-EzwJPXfyOf7rBUMjg&expected_price_source=share&expected_price_currency=brl&expected_price=4630",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "MIA",
-        "flightNumber": "1232",
-        "requestedMonth": "2027-01"
       }
     },
     {
@@ -9182,30 +8798,6 @@
       }
     },
     {
-      "id": "272a9912f4b12e3f572d",
-      "origin": "POA",
-      "destination": "SAN",
-      "departureAt": "2027-07-03T01:40:00-03:00",
-      "returnAt": "2027-07-31T20:04:00-07:00",
-      "price": 4746,
-      "currency": "BRL",
-      "airline": "CM",
-      "transfers": 1,
-      "returnTransfers": 1,
-      "foundAt": null,
-      "duration": 2711,
-      "actual": true,
-      "link": "/search/POA0307SAN31071?t=CM18145788001814639400001250POAPTYSAN18170642401817166300001461SANPTYPOA_52e82d63d54cc78d5129fd5f488b008b_68419&search_date=11122026&expected_price_uuid=01a26777-41d2-8031-67d7-aa3168619b07&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pqDA5fDuYIPIR7_8i5cR6g&expected_price_source=share&expected_price_currency=brl&expected_price=4746",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "SAN",
-        "flightNumber": "820",
-        "requestedMonth": "2027-07"
-      }
-    },
-    {
       "id": "8e70a00ac6db4bd7c592",
       "origin": "POA",
       "destination": "LIS",
@@ -9254,6 +8846,78 @@
       }
     },
     {
+      "id": "cb9914fea25fa36fb392",
+      "origin": "POA",
+      "destination": "MIA",
+      "departureAt": "2027-01-20T14:20:00-03:00",
+      "returnAt": "2027-02-03T01:35:00-05:00",
+      "price": 4930,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 2,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 2125,
+      "actual": true,
+      "link": "/search/POA2001MIA03021?t=AV18004548001800499800000870POAGRUBOGMIA18016185001801701000001255MIABOGGRUPOA_1f3827baa1663d725ae3d3c2968a83ac_71128&search_date=15122026&expected_price_uuid=01a2776a-7bf9-8031-6fa3-a7b6aea7b201&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dVQ60JrdLFnzrBa117Eg4g&expected_price_source=share&expected_price_currency=brl&expected_price=4930",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "MIA",
+        "flightNumber": "4743",
+        "requestedMonth": "2027-01"
+      }
+    },
+    {
+      "id": "64ace96480dd72013f00",
+      "origin": "POA",
+      "destination": "SAN",
+      "departureAt": "2027-07-03T01:40:00-03:00",
+      "returnAt": "2027-07-31T20:04:00-07:00",
+      "price": 5077,
+      "currency": "BRL",
+      "airline": "CM",
+      "transfers": 1,
+      "returnTransfers": 1,
+      "foundAt": null,
+      "duration": 2711,
+      "actual": true,
+      "link": "/search/POA0307SAN31071?t=CM18145788001814639400001250POAPTYSAN18170642401817166300001461SANPTYPOA_52e82d63d54cc78d5129fd5f488b008b_73202&search_date=14122026&expected_price_uuid=01a276da-43e9-8030-6dbf-dcc2712c1fab&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pqDA5fDuYIPIR7_8i5cR6g&expected_price_source=share&expected_price_currency=brl&expected_price=5077",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "SAN",
+        "flightNumber": "820",
+        "requestedMonth": "2027-07"
+      }
+    },
+    {
+      "id": "fdc65f261ec375bccc12",
+      "origin": "POA",
+      "destination": "ORL",
+      "departureAt": "2027-01-26T17:30:00-03:00",
+      "returnAt": "2027-02-09T22:10:00-05:00",
+      "price": 5161,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 1,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 3530,
+      "actual": true,
+      "link": "/search/POA2601ORL09021?t=G318009846001801063800001440POABSBMCO18022110001802343600002090MCOBOGGRUPOA_f723e20fd10ddb3a25aa505375d7b78a_74454&search_date=15122026&expected_price_uuid=01a27738-7167-8031-20dc-64fff22e1407&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qd43yz0wkLET1NgIf2mulw&expected_price_source=share&expected_price_currency=brl&expected_price=5161",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "MCO",
+        "flightNumber": "1795",
+        "requestedMonth": "2027-01"
+      }
+    },
+    {
       "id": "98a4751d7383d8c14221",
       "origin": "POA",
       "destination": "LIS",
@@ -9278,30 +8942,6 @@
       }
     },
     {
-      "id": "293d89bf669603cbe952",
-      "origin": "POA",
-      "destination": "AUA",
-      "departureAt": "2026-12-25T11:30:00-03:00",
-      "returnAt": "2027-01-03T11:45:00-04:00",
-      "price": 5763,
-      "currency": "BRL",
-      "airline": "G3",
-      "transfers": 2,
-      "returnTransfers": 2,
-      "foundAt": null,
-      "duration": 2785,
-      "actual": true,
-      "link": "/search/POA2512AUA03011?t=AV17981982001798281600001450POAGIGBOGAUA17989767001799060400001335AUABOGGRUPOA_9c4928c56d21b60d07d21a54cee46fa4_83229&search_date=12122026&expected_price_uuid=01a26b13-8abe-8030-67b1-f699e363ff0e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=0B7U6iAn4SmKo0HaJ2tD1Q&expected_price_source=share&expected_price_currency=brl&expected_price=5763",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "AUA",
-        "flightNumber": "4619",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
       "id": "9e497eb3474fd3af347b",
       "origin": "POA",
       "destination": "LIS",
@@ -9323,6 +8963,30 @@
         "destinationAirport": "LIS",
         "flightNumber": "118",
         "requestedMonth": "2027-07"
+      }
+    },
+    {
+      "id": "bba64751a44910af25b1",
+      "origin": "POA",
+      "destination": "MIA",
+      "departureAt": "2026-12-25T14:20:00-03:00",
+      "returnAt": "2027-01-03T06:55:00-05:00",
+      "price": 5890,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 2,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 3245,
+      "actual": true,
+      "link": "/search/POA2512MIA03011?t=AV17982084001798253400000870POAGRUBOGMIA17989593001799109000002375MIABOGGRUPOA_0489bd60175fa350080feb0752a6a69a_84970&search_date=15122026&expected_price_uuid=01a27744-e1a1-8030-ea34-6028dc659f26&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wcr1yr5hYXO9V6w_Ra5LmQ&expected_price_source=share&expected_price_currency=brl&expected_price=5890",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "MIA",
+        "flightNumber": "1237",
+        "requestedMonth": "2026-12"
       }
     },
     {
@@ -9398,6 +9062,54 @@
       }
     },
     {
+      "id": "3b5563a4eff44c8f8520",
+      "origin": "POA",
+      "destination": "YYJ",
+      "departureAt": "2027-05-13T15:45:00-03:00",
+      "returnAt": "2027-07-03T08:25:00-07:00",
+      "price": 7961,
+      "currency": "BRL",
+      "airline": "AD",
+      "transfers": 2,
+      "returnTransfers": 3,
+      "foundAt": null,
+      "duration": 3449,
+      "actual": true,
+      "link": "/search/POA1305YYJ03071?t=AC18102231001810336440002129POAGRUYULYYJ18146031001814696700001320YYJYVRIAHGRUPOA_e5297420184ff1dc863bea72aa3a25b9_114535&search_date=14122026&expected_price_uuid=01a2726b-8706-8031-633d-6657ea772ce5&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=rIvqPwRJSrkZiM_aW7aucw&expected_price_source=share&expected_price_currency=brl&expected_price=7961",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "YYJ",
+        "flightNumber": "6502",
+        "requestedMonth": "2027-05"
+      }
+    },
+    {
+      "id": "807dde964aa49ad2ae32",
+      "origin": "POA",
+      "destination": "SID",
+      "departureAt": "2027-02-01T11:10:00-03:00",
+      "returnAt": "2027-02-04T17:10:00-01:00",
+      "price": 8116,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 2,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 5435,
+      "actual": true,
+      "link": "/search/POA0102SID04021?t=AD18014802001801613100002095POAGIGLISSID18017610001801954200003340SIDLISVCPGRUPOA_89473a0491a3bbf2573d2c7a27b2efd5_116822&search_date=14122026&expected_price_uuid=01a273b1-8761-8030-2f83-6e2dc22a8714&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0m2TWjH7WZZLHqI-lajvaQ&expected_price_source=share&expected_price_currency=brl&expected_price=8116",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "SID",
+        "flightNumber": "1825",
+        "requestedMonth": "2027-02"
+      }
+    },
+    {
       "id": "137b3ef09d4e1b2e9695",
       "origin": "POA",
       "destination": "CPT",
@@ -9418,6 +9130,54 @@
         "originAirport": "POA",
         "destinationAirport": "CPT",
         "flightNumber": "3503",
+        "requestedMonth": "2026-12"
+      }
+    },
+    {
+      "id": "56200f5c46e728753de4",
+      "origin": "POA",
+      "destination": "SID",
+      "departureAt": "2027-07-02T04:20:00-03:00",
+      "returnAt": "2027-07-04T12:45:00-01:00",
+      "price": 10707,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 2,
+      "returnTransfers": 3,
+      "foundAt": null,
+      "duration": 4030,
+      "actual": true,
+      "link": "/search/POA0207SID04071?t=IB18145020001814636400002120POAGIGLISSID18147051001814812500001910SIDLISMADSCLPOA_71236b9f757f15023d1678388969164e_153470&search_date=14122026&expected_price_uuid=01a27395-6a22-8031-2cca-cda907ae77b5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YpMkPTwtG9wpkjl9pCl5Eg&expected_price_source=share&expected_price_currency=brl&expected_price=10707",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "SID",
+        "flightNumber": "2093",
+        "requestedMonth": "2027-07"
+      }
+    },
+    {
+      "id": "a9f6aa754ffc13bf2108",
+      "origin": "POA",
+      "destination": "SEL",
+      "departureAt": "2026-12-25T14:20:00-03:00",
+      "returnAt": "2027-01-16T13:20:00+09:00",
+      "price": 12271,
+      "currency": "BRL",
+      "airline": "G3",
+      "transfers": 2,
+      "returnTransfers": 2,
+      "foundAt": null,
+      "duration": 4245,
+      "actual": true,
+      "link": "/search/POA2512SEL16011?t=AF17982084001798370100001975POAGRUCDGICN18001056001800198600002270ICNCDGGRUPOA_ab910b2aeea481c5ce129a20ba0693f9_176933&search_date=15122026&expected_price_uuid=01a2779b-d7db-8030-6de8-42c9bad934cd&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH1%7CR0%7CTBC1&itinerary_key=3BCo8Z5x4M5n0joZhk8gRw&expected_price_source=share&expected_price_currency=brl&expected_price=12271",
+      "source": "Travelpayouts / Aviasales Data API",
+      "sourceEndpoint": "aviasales/v3/prices_for_dates",
+      "metadata": {
+        "originAirport": "POA",
+        "destinationAirport": "ICN",
+        "flightNumber": "1984",
         "requestedMonth": "2026-12"
       }
     },
@@ -9446,27 +9206,27 @@
       }
     },
     {
-      "id": "09753a69886215025e4b",
+      "id": "231f28ee627db0eacb3c",
       "origin": "POA",
-      "destination": "SEL",
-      "departureAt": "2026-12-25T15:00:00-03:00",
-      "returnAt": "2027-01-16T23:05:00+09:00",
-      "price": 13617,
+      "destination": "SID",
+      "departureAt": "2027-01-01T03:30:00-03:00",
+      "returnAt": "2027-01-04T13:15:00-01:00",
+      "price": 14369,
       "currency": "BRL",
-      "airline": "LA",
-      "transfers": 2,
+      "airline": "JJ",
+      "transfers": 3,
       "returnTransfers": 3,
       "foundAt": null,
-      "duration": 4180,
+      "duration": 7625,
       "actual": true,
-      "link": "/search/POA2512SEL16011?t=AF17982108001798370100001935POAGIGCDGICN18001407001800232200002245ICNAMSCDGGRUPOA_37cc4fb5588e98f4b46838614595a832_196671&search_date=13122026&expected_price_uuid=01a26d4a-7586-8031-6457-a707cddbb197&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=CUwDLQjra05UtC4BAtc_6w&expected_price_source=share&expected_price_currency=brl&expected_price=13617",
+      "link": "/search/POA0101SID04011?t=UX17987742001799021400004000POAGRUMADOPOSID17990685001799278800003625SIDBODLISGIGPOA_4c95d0c70cc3496899037aa43fbec4c4_205962&search_date=14122026&expected_price_uuid=01a27391-979b-8031-6041-cd6c4a945557&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2ItMNzbMKHMUYGxcoWqleQ&expected_price_source=share&expected_price_currency=brl&expected_price=14369",
       "source": "Travelpayouts / Aviasales Data API",
       "sourceEndpoint": "aviasales/v3/prices_for_dates",
       "metadata": {
         "originAirport": "POA",
-        "destinationAirport": "ICN",
-        "flightNumber": "3603",
-        "requestedMonth": "2026-12"
+        "destinationAirport": "SID",
+        "flightNumber": "3427",
+        "requestedMonth": "2027-01"
       }
     },
     {
@@ -9491,54 +9251,6 @@
         "destinationAirport": "CYB",
         "flightNumber": "3427",
         "requestedMonth": "2027-01"
-      }
-    },
-    {
-      "id": "6142eda875ba040c89fe",
-      "origin": "POA",
-      "destination": "DOH",
-      "departureAt": "2026-12-14T15:20:00-03:00",
-      "returnAt": "2026-12-17T02:30:00+03:00",
-      "price": 17388,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 4,
-      "returnTransfers": 3,
-      "foundAt": null,
-      "duration": 4220,
-      "actual": true,
-      "link": "/search/POA1412DOH17121?t=LA17972616001797406800002060POAVCPLISATHSHJDOH17974746001797582600002160DOHSAWFCOGRUPOA_d67e748cf64e51c68d3429b63ce39d97_251138&search_date=12122026&expected_price_uuid=01a26b2d-4169-8040-2bff-395910ea05b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kCku0Az-QBG1rG-RfAtMSQ&expected_price_source=share&expected_price_currency=brl&expected_price=17388",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "DOH",
-        "flightNumber": "2727",
-        "requestedMonth": "2026-12"
-      }
-    },
-    {
-      "id": "b0860a2caed6374777a9",
-      "origin": "POA",
-      "destination": "PEW",
-      "departureAt": "2026-12-14T08:25:00-03:00",
-      "returnAt": "2026-12-21T04:40:00+05:00",
-      "price": 19205,
-      "currency": "BRL",
-      "airline": "AD",
-      "transfers": 3,
-      "returnTransfers": 3,
-      "foundAt": null,
-      "duration": 4225,
-      "actual": true,
-      "link": "/search/POA1412PEW21121?t=AZ17972367001797384600001985POAGIGFCODOHPEW17978280001797933600002240PEWSHJFCOGRUPOA_57761605a3ba1ba058c8c6682bb0df62_277543&search_date=13122026&expected_price_uuid=01a26eef-0e4e-8030-2269-04493ad7e606&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HxL8OICdAQxMi1EEOUxacg&expected_price_source=share&expected_price_currency=brl&expected_price=19205",
-      "source": "Travelpayouts / Aviasales Data API",
-      "sourceEndpoint": "aviasales/v3/prices_for_dates",
-      "metadata": {
-        "originAirport": "POA",
-        "destinationAirport": "PEW",
-        "flightNumber": "2885",
-        "requestedMonth": "2026-12"
       }
     }
   ]
